@@ -1,0 +1,78 @@
+.foot {
+    display: flex;
+    flex-direction: column;
+    background-color: #e6f0ff;
+    border-radius: 20px;
+    box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.2);
+    padding: 30px 20px;
+    margin-top: 50px;
+}
+
+.foot-top {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.foot-top > div {
+    flex: 1 1 200px;
+    margin: 10px;
+    text-align: center;
+}
+
+.Head h2 {
+    color: #003366; 
+    margin-bottom: 10px;
+    font-family: 'Cambria', serif;
+}
+
+.Nav {
+    color: #000000; 
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+    padding: 0;
+    font-family: 'Cambria', serif;
+}
+
+.Nav li {
+    padding: 5px 0;
+}
+
+.Nav li:hover {
+    color: #3399ff; 
+}
+
+.Nav h3 {
+    margin: 5px 10px;
+    display: inline-block;
+    color: #000000; 
+}
+
+.Nav h3:hover {
+    color: #3399ff; 
+}
+
+.ref {
+    width: 200px;
+    height: auto;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+.foot-bottom {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+#DEV h1 {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #003366;
+    margin: 0;
+    font-family: 'Cambria', serif;
+}
